@@ -4,17 +4,17 @@
     "url": "https://autaia.com.br/",
     "icon": "https://icons.duckduckgo.com/ip3/autaia.com.br.ico",
     "slug": "site",
-    "status": "down",
-    "uptime": "91.76%",
-    "uptimeDay": "97.77%",
-    "uptimeWeek": "92.64%",
-    "uptimeMonth": "90.25%",
-    "uptimeYear": "91.76%",
-    "time": 1409,
-    "timeDay": 0,
-    "timeWeek": 2091,
-    "timeMonth": 1462,
-    "timeYear": 1409,
+    "status": "up",
+    "uptime": "90.55%",
+    "uptimeDay": "44.78%",
+    "uptimeWeek": "87.39%",
+    "uptimeMonth": "88.51%",
+    "uptimeYear": "90.55%",
+    "time": 1420,
+    "timeDay": 1955,
+    "timeWeek": 2147,
+    "timeMonth": 1490,
+    "timeYear": 1420,
     "dailyMinutesDown": {
       "2026-11-26": 118,
       "2026-11-25": 311,
@@ -29,7 +29,7 @@
       "2026-12-20": 571,
       "2026-12-19": 88,
       "2026-12-23": 290,
-      "2026-12-27": 32
+      "2026-12-27": 795
     }
   },
   {
@@ -37,17 +37,17 @@
     "url": "https://app.autaia.com.br/app/",
     "icon": "https://icons.duckduckgo.com/ip3/app.autaia.com.br.ico",
     "slug": "painel",
-    "status": "down",
-    "uptime": "91.85%",
-    "uptimeDay": "98.10%",
-    "uptimeWeek": "92.78%",
-    "uptimeMonth": "90.36%",
-    "uptimeYear": "91.85%",
-    "time": 642,
-    "timeDay": 0,
-    "timeWeek": 673,
-    "timeMonth": 637,
-    "timeYear": 642,
+    "status": "up",
+    "uptime": "90.64%",
+    "uptimeDay": "45.11%",
+    "uptimeWeek": "87.53%",
+    "uptimeMonth": "88.62%",
+    "uptimeYear": "90.64%",
+    "time": 644,
+    "timeDay": 768,
+    "timeWeek": 676,
+    "timeMonth": 644,
+    "timeYear": 644,
     "dailyMinutesDown": {
       "2026-11-26": 118,
       "2026-11-25": 307,
@@ -62,7 +62,7 @@
       "2026-12-20": 561,
       "2026-12-19": 84,
       "2026-12-23": 285,
-      "2026-12-27": 27
+      "2026-12-27": 790
     }
   },
   {
@@ -70,17 +70,17 @@
     "url": "https://api.autaia.com.br/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.autaia.com.br.ico",
     "slug": "api-e-webhooks",
-    "status": "down",
-    "uptime": "91.95%",
-    "uptimeDay": "98.44%",
-    "uptimeWeek": "92.93%",
-    "uptimeMonth": "90.47%",
-    "uptimeYear": "91.95%",
-    "time": 650,
-    "timeDay": 0,
-    "timeWeek": 655,
-    "timeMonth": 636,
-    "timeYear": 650,
+    "status": "up",
+    "uptime": "90.73%",
+    "uptimeDay": "45.45%",
+    "uptimeWeek": "87.67%",
+    "uptimeMonth": "88.73%",
+    "uptimeYear": "90.73%",
+    "time": 654,
+    "timeDay": 804,
+    "timeWeek": 661,
+    "timeMonth": 645,
+    "timeYear": 654,
     "dailyMinutesDown": {
       "2026-11-26": 119,
       "2026-11-25": 302,
@@ -95,7 +95,7 @@
       "2026-12-20": 552,
       "2026-12-19": 79,
       "2026-12-23": 280,
-      "2026-12-27": 22
+      "2026-12-27": 786
     }
   }
 ]
